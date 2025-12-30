@@ -1,0 +1,6 @@
+n=(10)
+print(n)
+print(type(n))
+n=(18.56)
+print(n)
+print(type(n))
